@@ -1,0 +1,57 @@
+edit: layers.23.mlp_in rho 0.05
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 10016.82it/s]
+
+Top-1 prediction after the prompt (report half, % of prompts):
+               unedited  LASER
+function word      74.7   24.2
+other              15.2   56.8
+true object        10.1   19.0
+
+Where predictions moved (rows = unedited top-1 category, columns = after LASER; counts):
+LASER          function word  other  true object
+unedited                                        
+function word            967   1670          351
+other                      1    579           28
+true object                0     25          379
+
+Spearman(token prior, change in log-prob), top half of vocab by prior: -0.689  (negative = the edit pushes probability away from tokens the model favours everywhere)
+average probability on function words: 36.5% -> 6.1%
+average entropy of the next-token distribution: 4.59 -> 6.69 nats
+average probability on the true object's first token: 4.93% -> 5.39%
+
+Most suppressed tokens (average change in log-prob; prior = average log-prob before):
+ token  change  prior      which
+' the'   -2.81  -2.85 suppressed
+  '\n'   -2.56  -5.38 suppressed
+  ' a'   -2.36  -4.27 suppressed
+   ','   -2.26  -7.04 suppressed
+  ' ('   -2.23  -8.43 suppressed
+  '  '   -2.17  -7.84 suppressed
+  ' "'   -2.15  -6.98 suppressed
+   '-'   -2.13 -10.03 suppressed
+ ' in'   -2.05  -7.66 suppressed
+' and'   -2.04  -7.68 suppressed
+ ' of'   -1.75  -8.86 suppressed
+ ' or'   -1.71  -9.56 suppressed
+  " '"   -1.60  -8.23 suppressed
+  ' I'   -1.59  -7.76 suppressed
+   ' '   -1.57  -9.13 suppressed
+
+Most boosted tokens:
+          token  change      prior   which
+   ' GENERATED'    6.27 -22.879999 boosted
+        'empre'    6.25 -21.000000 boosted
+        ' answ'    6.10 -19.040001 boosted
+        '"}](#'    6.10 -21.430000 boosted
+         'FFIR'    5.97 -21.719999 boosted
+      ' acknow'    5.95 -19.030001 boosted
+       'debted'    5.89 -21.260000 boosted
+' assertEquals'    5.82 -20.370001 boosted
+        'bject'    5.78 -19.969999 boosted
+          ' <!'    5.74 -18.780001 boosted
+         'axel'    5.70 -20.250000 boosted
+        'toolt'    5.70 -22.410000 boosted
+          'gtr'    5.69 -21.299999 boosted
+  ' Spacewatch'    5.65 -19.900000 boosted
+         'fefe'    5.56 -19.950001 boosted
+VOCAB_OK results/vocab_pythia14

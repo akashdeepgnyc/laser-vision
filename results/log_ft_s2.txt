@@ -1,0 +1,13 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': '08c1a0c85fac00209fc2ecf69ab0a6375c4d616a', 'git_dirty': False, 'time': '2026-11-29T02:43:53-0500'}
+10899 training images, 100 classes, per-class 500..5
+{'epoch': 1, 'train_loss': 1.85949081261137, 'minutes': 17.55, 'acc': 0.6594, 'acc_many': 0.8817142857142857, 'acc_medium': 0.6874285714285714, 'acc_few': 0.36733333333333335}
+{'epoch': 2, 'train_loss': 0.43728043573780145, 'minutes': 16.33, 'acc': 0.7008, 'acc_many': 0.8817142857142857, 'acc_medium': 0.6817142857142857, 'acc_few': 0.512}
+{'epoch': 3, 'train_loss': 0.20566026654225553, 'minutes': 17.68, 'acc': 0.7398, 'acc_many': 0.8862857142857142, 'acc_medium': 0.7548571428571429, 'acc_few': 0.5513333333333333}
+{'epoch': 4, 'train_loss': 0.10777151665125927, 'minutes': 19.01, 'acc': 0.7594, 'acc_many': 0.9028571428571428, 'acc_medium': 0.7697142857142857, 'acc_few': 0.58}
+{'epoch': 5, 'train_loss': 0.03366070847136932, 'minutes': 17.86, 'acc': 0.7672, 'acc_many': 0.9034285714285715, 'acc_medium': 0.7817142857142857, 'acc_few': 0.5913333333333334}
+{'epoch': 6, 'train_loss': 0.018883750724464195, 'minutes': 17.1, 'acc': 0.7678, 'acc_many': 0.9125714285714286, 'acc_medium': 0.7754285714285715, 'acc_few': 0.59}
+{'epoch': 7, 'train_loss': 0.008379564018420946, 'minutes': 16.62, 'acc': 0.7822, 'acc_many': 0.9188571428571428, 'acc_medium': 0.7977142857142857, 'acc_few': 0.6046666666666667}
+{'epoch': 8, 'train_loss': 0.004625049668619931, 'minutes': 17.91, 'acc': 0.7818, 'acc_many': 0.9257142857142857, 'acc_medium': 0.7925714285714286, 'acc_few': 0.6013333333333334}
+{'epoch': 9, 'train_loss': 0.002689628208757998, 'minutes': 17.94, 'acc': 0.7868, 'acc_many': 0.9325714285714286, 'acc_medium': 0.796, 'acc_few': 0.606}
+{'epoch': 10, 'train_loss': 0.0015850545098674634, 'minutes': 17.98, 'acc': 0.7866, 'acc_many': 0.9325714285714286, 'acc_medium': 0.7948571428571428, 'acc_few': 0.6066666666666667}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_vitb16_s2

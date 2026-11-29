@@ -1,0 +1,14 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': '08c1a0c85fac00209fc2ecf69ab0a6375c4d616a', 'git_dirty': False, 'time': '2026-11-29T05:40:05-0500'}
+10899 training images, 100 classes, per-class 500..5
+LoRA rank 16: 2,436,196 trainable parameters
+{'epoch': 1, 'train_loss': 1.498913825082639, 'minutes': 14.8, 'acc': 0.6652, 'acc_many': 0.8457142857142858, 'acc_medium': 0.6388571428571429, 'acc_few': 0.48533333333333334}
+{'epoch': 2, 'train_loss': 0.6189885929532765, 'minutes': 15.19, 'acc': 0.6994, 'acc_many': 0.864, 'acc_medium': 0.6605714285714286, 'acc_few': 0.5526666666666666}
+{'epoch': 3, 'train_loss': 0.3757370769475038, 'minutes': 15.22, 'acc': 0.7344, 'acc_many': 0.8931428571428571, 'acc_medium': 0.7297142857142858, 'acc_few': 0.5546666666666666}
+{'epoch': 4, 'train_loss': 0.22792034592381147, 'minutes': 14.97, 'acc': 0.7298, 'acc_many': 0.8885714285714286, 'acc_medium': 0.7302857142857143, 'acc_few': 0.544}
+{'epoch': 5, 'train_loss': 0.11915808676433397, 'minutes': 27.82, 'acc': 0.7372, 'acc_many': 0.8977142857142857, 'acc_medium': 0.7314285714285714, 'acc_few': 0.5566666666666666}
+{'epoch': 6, 'train_loss': 0.050126480122978996, 'minutes': 10.35, 'acc': 0.7686, 'acc_many': 0.9108571428571428, 'acc_medium': 0.7737142857142857, 'acc_few': 0.5966666666666667}
+{'epoch': 7, 'train_loss': 0.020328159905726683, 'minutes': 10.06, 'acc': 0.782, 'acc_many': 0.9194285714285715, 'acc_medium': 0.7914285714285715, 'acc_few': 0.6106666666666667}
+{'epoch': 8, 'train_loss': 0.006785614825846611, 'minutes': 9.97, 'acc': 0.7882, 'acc_many': 0.9234285714285714, 'acc_medium': 0.8011428571428572, 'acc_few': 0.6153333333333333}
+{'epoch': 9, 'train_loss': 0.0038700117463850428, 'minutes': 9.88, 'acc': 0.7912, 'acc_many': 0.928, 'acc_medium': 0.8022857142857143, 'acc_few': 0.6186666666666667}
+{'epoch': 10, 'train_loss': 0.0023353598380468675, 'minutes': 9.82, 'acc': 0.7926, 'acc_many': 0.9291428571428572, 'acc_medium': 0.8017142857142857, 'acc_few': 0.6226666666666667}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_lora16_s2

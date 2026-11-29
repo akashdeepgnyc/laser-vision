@@ -1,0 +1,29 @@
+{
+ "target": "layers.23.mlp_in",
+ "rho": 0.05,
+ "spearman_prior_delta": -0.6885887393720903,
+ "fn_mass": [
+  36.51143264770508,
+  6.068493366241455
+ ],
+ "entropy": [
+  4.588852882385254,
+  6.68540620803833
+ ],
+ "true_prob": [
+  4.93380069732666,
+  5.393802165985107
+ ],
+ "categories": {
+  "unedited": {
+   "function word": 74.7,
+   "other": 15.2,
+   "true object": 10.1
+  },
+  "LASER": {
+   "function word": 24.2,
+   "other": 56.8,
+   "true object": 19.0
+  }
+ }
+}
