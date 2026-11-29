@@ -1,0 +1,159 @@
+{'scale': 0.6, 'tau': 0.0, 'split': 'select', 'all': 78.6, 'loss': 0.91, 'ece': 7.48, 'many': 92.51, 'medium': 78.34, 'few': 62.67}
+{'scale': 0.6, 'tau': 0.5, 'split': 'select', 'all': 82.66, 'loss': 0.77, 'ece': 12.0, 'many': 91.31, 'medium': 80.86, 'few': 74.67}
+{'scale': 0.6, 'tau': 1.0, 'split': 'select', 'all': 83.1, 'loss': 0.83, 'ece': 17.76, 'many': 86.97, 'medium': 80.23, 'few': 81.93}
+{'scale': 0.6, 'tau': 1.25, 'split': 'select', 'all': 80.62, 'loss': 0.94, 'ece': 19.64, 'many': 80.4, 'medium': 78.74, 'few': 83.07}
+{'scale': 0.6, 'tau': 1.5, 'split': 'select', 'all': 75.78, 'loss': 1.12, 'ece': 19.46, 'many': 68.17, 'medium': 76.17, 'few': 84.2}
+{'scale': 0.6, 'tau': 2.0, 'split': 'select', 'all': 59.84, 'loss': 1.64, 'ece': 10.8, 'many': 34.86, 'medium': 64.23, 'few': 83.87}
+{'scale': 0.6, 'tau': 2.5, 'split': 'select', 'all': 45.06, 'loss': 2.36, 'ece': 4.01, 'many': 9.89, 'medium': 47.6, 'few': 83.13}
+{'scale': 0.6, 'tau': 0.0, 'split': 'report', 'all': 79.28, 'loss': 0.89, 'ece': 8.35, 'many': 92.4, 'medium': 79.26, 'few': 64.0}
+{'scale': 0.6, 'tau': 0.5, 'split': 'report', 'all': 83.44, 'loss': 0.76, 'ece': 12.48, 'many': 91.71, 'medium': 82.0, 'few': 75.47}
+{'scale': 0.6, 'tau': 1.0, 'split': 'report', 'all': 83.96, 'loss': 0.82, 'ece': 18.36, 'many': 88.17, 'medium': 81.43, 'few': 82.0}
+{'scale': 0.6, 'tau': 1.25, 'split': 'report', 'all': 81.54, 'loss': 0.93, 'ece': 20.33, 'many': 81.71, 'medium': 79.2, 'few': 84.07}
+{'scale': 0.6, 'tau': 1.5, 'split': 'report', 'all': 76.16, 'loss': 1.11, 'ece': 19.67, 'many': 69.14, 'medium': 76.0, 'few': 84.53}
+{'scale': 0.6, 'tau': 2.0, 'split': 'report', 'all': 60.06, 'loss': 1.64, 'ece': 10.98, 'many': 34.0, 'medium': 64.8, 'few': 84.93}
+{'scale': 0.6, 'tau': 2.5, 'split': 'report', 'all': 45.06, 'loss': 2.36, 'ece': 3.39, 'many': 9.09, 'medium': 48.4, 'few': 83.13}
+{'scale': 0.7, 'tau': 0.0, 'split': 'select', 'all': 79.62, 'loss': 0.79, 'ece': 4.47, 'many': 93.03, 'medium': 79.43, 'few': 64.2}
+{'scale': 0.7, 'tau': 0.5, 'split': 'select', 'all': 82.86, 'loss': 0.64, 'ece': 1.84, 'many': 92.06, 'medium': 81.94, 'few': 73.2}
+{'scale': 0.7, 'tau': 1.0, 'split': 'select', 'all': 84.56, 'loss': 0.6, 'ece': 4.45, 'many': 89.89, 'medium': 82.63, 'few': 80.6}
+{'scale': 0.7, 'tau': 1.25, 'split': 'select', 'all': 84.26, 'loss': 0.64, 'ece': 6.62, 'many': 87.89, 'medium': 82.06, 'few': 82.6}
+{'scale': 0.7, 'tau': 1.5, 'split': 'select', 'all': 83.14, 'loss': 0.71, 'ece': 9.04, 'many': 84.46, 'medium': 80.86, 'few': 84.27}
+{'scale': 0.7, 'tau': 2.0, 'split': 'select', 'all': 76.06, 'loss': 1.01, 'ece': 10.67, 'many': 66.17, 'medium': 77.6, 'few': 85.8}
+{'scale': 0.7, 'tau': 2.5, 'split': 'select', 'all': 61.9, 'loss': 1.53, 'ece': 3.96, 'many': 35.2, 'medium': 68.23, 'few': 85.67}
+{'scale': 0.7, 'tau': 0.0, 'split': 'report', 'all': 80.66, 'loss': 0.77, 'ece': 4.0, 'many': 93.26, 'medium': 80.97, 'few': 65.6}
+{'scale': 0.7, 'tau': 0.5, 'split': 'report', 'all': 83.68, 'loss': 0.62, 'ece': 1.68, 'many': 92.57, 'medium': 82.69, 'few': 74.47}
+{'scale': 0.7, 'tau': 1.0, 'split': 'report', 'all': 85.3, 'loss': 0.59, 'ece': 4.8, 'many': 90.74, 'medium': 83.66, 'few': 80.87}
+{'scale': 0.7, 'tau': 1.25, 'split': 'report', 'all': 85.38, 'loss': 0.63, 'ece': 7.37, 'many': 88.69, 'medium': 83.26, 'few': 84.0}
+{'scale': 0.7, 'tau': 1.5, 'split': 'report', 'all': 84.08, 'loss': 0.7, 'ece': 9.63, 'many': 85.77, 'medium': 81.49, 'few': 85.13}
+{'scale': 0.7, 'tau': 2.0, 'split': 'report', 'all': 76.04, 'loss': 1.01, 'ece': 10.38, 'many': 66.29, 'medium': 76.91, 'few': 86.4}
+{'scale': 0.7, 'tau': 2.5, 'split': 'report', 'all': 62.26, 'loss': 1.53, 'ece': 4.33, 'many': 34.8, 'medium': 68.51, 'few': 87.0}
+{'scale': 0.8, 'tau': 0.0, 'split': 'select', 'all': 79.92, 'loss': 0.79, 'ece': 7.62, 'many': 93.2, 'medium': 80.11, 'few': 64.2}
+{'scale': 0.8, 'tau': 0.5, 'split': 'select', 'all': 82.74, 'loss': 0.63, 'ece': 5.19, 'many': 92.29, 'medium': 82.29, 'few': 72.13}
+{'scale': 0.8, 'tau': 1.0, 'split': 'select', 'all': 84.54, 'loss': 0.56, 'ece': 2.82, 'many': 90.91, 'medium': 83.2, 'few': 78.67}
+{'scale': 0.8, 'tau': 1.25, 'split': 'select', 'all': 84.92, 'loss': 0.55, 'ece': 1.82, 'many': 90.0, 'medium': 83.14, 'few': 81.07}
+{'scale': 0.8, 'tau': 1.5, 'split': 'select', 'all': 84.7, 'loss': 0.57, 'ece': 1.12, 'many': 88.11, 'medium': 82.51, 'few': 83.27}
+{'scale': 0.8, 'tau': 2.0, 'split': 'select', 'all': 82.24, 'loss': 0.71, 'ece': 4.08, 'many': 81.2, 'medium': 80.8, 'few': 85.13}
+{'scale': 0.8, 'tau': 2.5, 'split': 'select', 'all': 74.7, 'loss': 1.03, 'ece': 4.24, 'many': 62.17, 'medium': 77.09, 'few': 86.53}
+{'scale': 0.8, 'tau': 0.0, 'split': 'report', 'all': 80.52, 'loss': 0.77, 'ece': 6.74, 'many': 93.49, 'medium': 81.14, 'few': 64.67}
+{'scale': 0.8, 'tau': 0.5, 'split': 'report', 'all': 83.76, 'loss': 0.62, 'ece': 4.42, 'many': 93.09, 'medium': 83.31, 'few': 73.4}
+{'scale': 0.8, 'tau': 1.0, 'split': 'report', 'all': 85.36, 'loss': 0.55, 'ece': 2.3, 'many': 91.83, 'medium': 84.06, 'few': 79.33}
+{'scale': 0.8, 'tau': 1.25, 'split': 'report', 'all': 86.04, 'loss': 0.54, 'ece': 1.51, 'many': 90.8, 'medium': 84.29, 'few': 82.53}
+{'scale': 0.8, 'tau': 1.5, 'split': 'report', 'all': 85.94, 'loss': 0.57, 'ece': 1.79, 'many': 88.86, 'medium': 84.06, 'few': 84.73}
+{'scale': 0.8, 'tau': 2.0, 'split': 'report', 'all': 83.38, 'loss': 0.71, 'ece': 4.82, 'many': 82.8, 'medium': 81.26, 'few': 86.53}
+{'scale': 0.8, 'tau': 2.5, 'split': 'report', 'all': 74.96, 'loss': 1.03, 'ece': 4.86, 'many': 61.66, 'medium': 77.09, 'few': 88.0}
+{'scale': 0.9, 'tau': 0.0, 'split': 'select', 'all': 79.52, 'loss': 0.85, 'ece': 9.97, 'many': 93.03, 'medium': 80.17, 'few': 63.0}
+{'scale': 0.9, 'tau': 0.5, 'split': 'select', 'all': 82.12, 'loss': 0.68, 'ece': 7.6, 'many': 92.34, 'medium': 81.94, 'few': 70.4}
+{'scale': 0.9, 'tau': 1.0, 'split': 'select', 'all': 84.04, 'loss': 0.59, 'ece': 5.41, 'many': 91.26, 'medium': 83.03, 'few': 76.8}
+{'scale': 0.9, 'tau': 1.25, 'split': 'select', 'all': 84.54, 'loss': 0.56, 'ece': 4.51, 'many': 90.46, 'medium': 83.37, 'few': 79.0}
+{'scale': 0.9, 'tau': 1.5, 'split': 'select', 'all': 84.84, 'loss': 0.56, 'ece': 3.65, 'many': 89.31, 'medium': 83.26, 'few': 81.47}
+{'scale': 0.9, 'tau': 2.0, 'split': 'select', 'all': 84.16, 'loss': 0.62, 'ece': 1.78, 'many': 85.83, 'medium': 82.11, 'few': 84.6}
+{'scale': 0.9, 'tau': 2.5, 'split': 'select', 'all': 80.26, 'loss': 0.79, 'ece': 1.75, 'many': 76.17, 'medium': 79.49, 'few': 85.93}
+{'scale': 0.9, 'tau': 0.0, 'split': 'report', 'all': 80.16, 'loss': 0.82, 'ece': 9.22, 'many': 93.43, 'medium': 80.97, 'few': 63.73}
+{'scale': 0.9, 'tau': 0.5, 'split': 'report', 'all': 83.06, 'loss': 0.66, 'ece': 6.85, 'many': 93.2, 'medium': 82.8, 'few': 71.53}
+{'scale': 0.9, 'tau': 1.0, 'split': 'report', 'all': 85.04, 'loss': 0.57, 'ece': 4.76, 'many': 92.11, 'medium': 84.11, 'few': 77.87}
+{'scale': 0.9, 'tau': 1.25, 'split': 'report', 'all': 85.7, 'loss': 0.55, 'ece': 3.87, 'many': 91.43, 'medium': 84.4, 'few': 80.53}
+{'scale': 0.9, 'tau': 1.5, 'split': 'report', 'all': 86.0, 'loss': 0.55, 'ece': 3.04, 'many': 90.0, 'medium': 84.57, 'few': 83.0}
+{'scale': 0.9, 'tau': 2.0, 'split': 'report', 'all': 85.28, 'loss': 0.61, 'ece': 2.16, 'many': 86.86, 'medium': 83.43, 'few': 85.6}
+{'scale': 0.9, 'tau': 2.5, 'split': 'report', 'all': 81.32, 'loss': 0.79, 'ece': 2.92, 'many': 77.37, 'medium': 79.94, 'few': 87.53}
+{'scale': 1.0, 'tau': 0.0, 'split': 'select', 'all': 78.7, 'loss': 0.94, 'ece': 11.68, 'many': 92.8, 'medium': 79.49, 'few': 61.33}
+{'scale': 1.0, 'tau': 0.5, 'split': 'select', 'all': 81.22, 'loss': 0.76, 'ece': 9.76, 'many': 92.17, 'medium': 81.09, 'few': 68.6}
+{'scale': 1.0, 'tau': 1.0, 'split': 'select', 'all': 83.16, 'loss': 0.65, 'ece': 7.73, 'many': 90.97, 'medium': 82.57, 'few': 74.73}
+{'scale': 1.0, 'tau': 1.25, 'split': 'select', 'all': 83.56, 'loss': 0.62, 'ece': 6.79, 'many': 90.46, 'medium': 82.51, 'few': 76.73}
+{'scale': 1.0, 'tau': 1.5, 'split': 'select', 'all': 84.12, 'loss': 0.6, 'ece': 5.83, 'many': 89.83, 'medium': 82.51, 'few': 79.33}
+{'scale': 1.0, 'tau': 2.0, 'split': 'select', 'all': 84.1, 'loss': 0.61, 'ece': 4.02, 'many': 87.03, 'medium': 82.17, 'few': 82.93}
+{'scale': 1.0, 'tau': 2.5, 'split': 'select', 'all': 82.22, 'loss': 0.72, 'ece': 2.83, 'many': 81.49, 'medium': 80.91, 'few': 84.6}
+{'scale': 1.0, 'tau': 0.0, 'split': 'report', 'all': 79.38, 'loss': 0.91, 'ece': 11.21, 'many': 93.14, 'medium': 80.51, 'few': 62.0}
+{'scale': 1.0, 'tau': 0.5, 'split': 'report', 'all': 81.94, 'loss': 0.74, 'ece': 9.0, 'many': 92.86, 'medium': 81.94, 'few': 69.2}
+{'scale': 1.0, 'tau': 1.0, 'split': 'report', 'all': 84.02, 'loss': 0.63, 'ece': 6.82, 'many': 92.23, 'medium': 83.26, 'few': 75.33}
+{'scale': 1.0, 'tau': 1.25, 'split': 'report', 'all': 84.84, 'loss': 0.6, 'ece': 5.91, 'many': 91.66, 'medium': 83.37, 'few': 78.6}
+{'scale': 1.0, 'tau': 1.5, 'split': 'report', 'all': 85.16, 'loss': 0.59, 'ece': 5.33, 'many': 90.4, 'medium': 83.89, 'few': 80.53}
+{'scale': 1.0, 'tau': 2.0, 'split': 'report', 'all': 84.8, 'loss': 0.61, 'ece': 4.03, 'many': 87.31, 'medium': 82.97, 'few': 84.0}
+{'scale': 1.0, 'tau': 2.5, 'split': 'report', 'all': 83.06, 'loss': 0.72, 'ece': 2.6, 'many': 81.94, 'medium': 81.26, 'few': 86.47}
+
+select half:
+ scale  tau   all  loss   ece  many  medium   few
+   0.6 0.00 78.60  0.91  7.48 92.51   78.34 62.67
+   0.6 0.50 82.66  0.77 12.00 91.31   80.86 74.67
+   0.6 1.00 83.10  0.83 17.76 86.97   80.23 81.93
+   0.6 1.25 80.62  0.94 19.64 80.40   78.74 83.07
+   0.6 1.50 75.78  1.12 19.46 68.17   76.17 84.20
+   0.6 2.00 59.84  1.64 10.80 34.86   64.23 83.87
+   0.6 2.50 45.06  2.36  4.01  9.89   47.60 83.13
+   0.7 0.00 79.62  0.79  4.47 93.03   79.43 64.20
+   0.7 0.50 82.86  0.64  1.84 92.06   81.94 73.20
+   0.7 1.00 84.56  0.60  4.45 89.89   82.63 80.60
+   0.7 1.25 84.26  0.64  6.62 87.89   82.06 82.60
+   0.7 1.50 83.14  0.71  9.04 84.46   80.86 84.27
+   0.7 2.00 76.06  1.01 10.67 66.17   77.60 85.80
+   0.7 2.50 61.90  1.53  3.96 35.20   68.23 85.67
+   0.8 0.00 79.92  0.79  7.62 93.20   80.11 64.20
+   0.8 0.50 82.74  0.63  5.19 92.29   82.29 72.13
+   0.8 1.00 84.54  0.56  2.82 90.91   83.20 78.67
+   0.8 1.25 84.92  0.55  1.82 90.00   83.14 81.07
+   0.8 1.50 84.70  0.57  1.12 88.11   82.51 83.27
+   0.8 2.00 82.24  0.71  4.08 81.20   80.80 85.13
+   0.8 2.50 74.70  1.03  4.24 62.17   77.09 86.53
+   0.9 0.00 79.52  0.85  9.97 93.03   80.17 63.00
+   0.9 0.50 82.12  0.68  7.60 92.34   81.94 70.40
+   0.9 1.00 84.04  0.59  5.41 91.26   83.03 76.80
+   0.9 1.25 84.54  0.56  4.51 90.46   83.37 79.00
+   0.9 1.50 84.84  0.56  3.65 89.31   83.26 81.47
+   0.9 2.00 84.16  0.62  1.78 85.83   82.11 84.60
+   0.9 2.50 80.26  0.79  1.75 76.17   79.49 85.93
+   1.0 0.00 78.70  0.94 11.68 92.80   79.49 61.33
+   1.0 0.50 81.22  0.76  9.76 92.17   81.09 68.60
+   1.0 1.00 83.16  0.65  7.73 90.97   82.57 74.73
+   1.0 1.25 83.56  0.62  6.79 90.46   82.51 76.73
+   1.0 1.50 84.12  0.60  5.83 89.83   82.51 79.33
+   1.0 2.00 84.10  0.61  4.02 87.03   82.17 82.93
+   1.0 2.50 82.22  0.72  2.83 81.49   80.91 84.60
+
+report half:
+ scale  tau   all  loss   ece  many  medium   few
+   0.6 0.00 79.28  0.89  8.35 92.40   79.26 64.00
+   0.6 0.50 83.44  0.76 12.48 91.71   82.00 75.47
+   0.6 1.00 83.96  0.82 18.36 88.17   81.43 82.00
+   0.6 1.25 81.54  0.93 20.33 81.71   79.20 84.07
+   0.6 1.50 76.16  1.11 19.67 69.14   76.00 84.53
+   0.6 2.00 60.06  1.64 10.98 34.00   64.80 84.93
+   0.6 2.50 45.06  2.36  3.39  9.09   48.40 83.13
+   0.7 0.00 80.66  0.77  4.00 93.26   80.97 65.60
+   0.7 0.50 83.68  0.62  1.68 92.57   82.69 74.47
+   0.7 1.00 85.30  0.59  4.80 90.74   83.66 80.87
+   0.7 1.25 85.38  0.63  7.37 88.69   83.26 84.00
+   0.7 1.50 84.08  0.70  9.63 85.77   81.49 85.13
+   0.7 2.00 76.04  1.01 10.38 66.29   76.91 86.40
+   0.7 2.50 62.26  1.53  4.33 34.80   68.51 87.00
+   0.8 0.00 80.52  0.77  6.74 93.49   81.14 64.67
+   0.8 0.50 83.76  0.62  4.42 93.09   83.31 73.40
+   0.8 1.00 85.36  0.55  2.30 91.83   84.06 79.33
+   0.8 1.25 86.04  0.54  1.51 90.80   84.29 82.53
+   0.8 1.50 85.94  0.57  1.79 88.86   84.06 84.73
+   0.8 2.00 83.38  0.71  4.82 82.80   81.26 86.53
+   0.8 2.50 74.96  1.03  4.86 61.66   77.09 88.00
+   0.9 0.00 80.16  0.82  9.22 93.43   80.97 63.73
+   0.9 0.50 83.06  0.66  6.85 93.20   82.80 71.53
+   0.9 1.00 85.04  0.57  4.76 92.11   84.11 77.87
+   0.9 1.25 85.70  0.55  3.87 91.43   84.40 80.53
+   0.9 1.50 86.00  0.55  3.04 90.00   84.57 83.00
+   0.9 2.00 85.28  0.61  2.16 86.86   83.43 85.60
+   0.9 2.50 81.32  0.79  2.92 77.37   79.94 87.53
+   1.0 0.00 79.38  0.91 11.21 93.14   80.51 62.00
+   1.0 0.50 81.94  0.74  9.00 92.86   81.94 69.20
+   1.0 1.00 84.02  0.63  6.82 92.23   83.26 75.33
+   1.0 1.25 84.84  0.60  5.91 91.66   83.37 78.60
+   1.0 1.50 85.16  0.59  5.33 90.40   83.89 80.53
+   1.0 2.00 84.80  0.61  4.03 87.31   82.97 84.00
+   1.0 2.50 83.06  0.72  2.60 81.94   81.26 86.47
+
+fine-tuned as is: report all 79.38, many 93.14, medium 80.51, few 62.00
+shrink only: chosen on select -> scale 0.8, tau 0.0 | report all 80.52, many 93.49, medium 81.14, few 64.67
+logit adjustment only: chosen on select -> scale 1.0, tau 1.5 | report all 85.16, many 90.40, medium 83.89, few 80.53
+both: chosen on select -> scale 0.8, tau 1.25 | report all 86.04, many 90.80, medium 84.29, few 82.53
+
+Paired bootstrap on the report half (95% CI, points):
+  shrink only - fine-tuned as is: all +1.14 [+0.62, +1.66]   few +2.67 [+1.40, +3.93]
+  logit adjustment only - fine-tuned as is: all +5.78 [+4.94, +6.64]   few +18.53 [+16.53, +20.60]
+  both - logit adjustment only: all +0.88 [+0.38, +1.40]   few +2.00 [+0.93, +3.13]
+  both - shrink only: all +5.52 [+4.74, +6.38]   few +17.87 [+15.87, +19.80]
+per-class accuracy (report half) -> results/ci_full_s3_perclass.csv
+INTERP_OK results/ci_full_s3.csv

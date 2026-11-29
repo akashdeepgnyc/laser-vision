@@ -1,0 +1,13 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': '3e0fbc8eded4796c22d74fc84102b9f4a3081918', 'git_dirty': False, 'time': '2026-11-29T08:22:37-0500'}
+10899 training images, 100 classes, per-class 500..5
+{'epoch': 1, 'train_loss': 1.7822452709734264, 'minutes': 10.73, 'acc': 0.6424, 'acc_many': 0.8685714285714285, 'acc_medium': 0.6371428571428571, 'acc_few': 0.38466666666666666}
+{'epoch': 2, 'train_loss': 0.44567681035119766, 'minutes': 10.87, 'acc': 0.6998, 'acc_many': 0.8851428571428571, 'acc_medium': 0.7148571428571429, 'acc_few': 0.466}
+{'epoch': 3, 'train_loss': 0.19158572316322683, 'minutes': 10.9, 'acc': 0.7552, 'acc_many': 0.8914285714285715, 'acc_medium': 0.7765714285714286, 'acc_few': 0.5713333333333334}
+{'epoch': 4, 'train_loss': 0.09974116868478768, 'minutes': 10.92, 'acc': 0.7504, 'acc_many': 0.9074285714285715, 'acc_medium': 0.7577142857142857, 'acc_few': 0.5586666666666666}
+{'epoch': 5, 'train_loss': 0.05843924525497028, 'minutes': 10.9, 'acc': 0.7662, 'acc_many': 0.9154285714285715, 'acc_medium': 0.7651428571428571, 'acc_few': 0.5933333333333334}
+{'epoch': 6, 'train_loss': 0.018923054203627318, 'minutes': 11.12, 'acc': 0.782, 'acc_many': 0.9142857142857143, 'acc_medium': 0.7971428571428572, 'acc_few': 0.61}
+{'epoch': 7, 'train_loss': 0.009259270820674511, 'minutes': 11.14, 'acc': 0.7832, 'acc_many': 0.9222857142857143, 'acc_medium': 0.7925714285714286, 'acc_few': 0.61}
+{'epoch': 8, 'train_loss': 0.004008357352174305, 'minutes': 11.34, 'acc': 0.7854, 'acc_many': 0.9251428571428572, 'acc_medium': 0.7988571428571428, 'acc_few': 0.6066666666666667}
+{'epoch': 9, 'train_loss': 0.0024434593170737885, 'minutes': 12.53, 'acc': 0.7866, 'acc_many': 0.9268571428571428, 'acc_medium': 0.7931428571428571, 'acc_few': 0.6153333333333333}
+{'epoch': 10, 'train_loss': 0.002269333969635064, 'minutes': 19.16, 'acc': 0.7866, 'acc_many': 0.928, 'acc_medium': 0.7942857142857143, 'acc_few': 0.6126666666666667}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_vitb16_s3
