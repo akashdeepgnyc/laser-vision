@@ -1,0 +1,13 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': 'd48022743be3492454d89efb02c159bfe9fafd62', 'git_dirty': False, 'time': '2026-11-29T13:28:45-0500'}
+10899 training images, 100 classes, per-class 500..5
+{'epoch': 1, 'train_loss': 1.842778993098617, 'minutes': 16.77, 'acc': 0.636, 'acc_many': 0.8862857142857142, 'acc_medium': 0.6651428571428571, 'acc_few': 0.31}
+{'epoch': 2, 'train_loss': 0.44486237252868516, 'minutes': 16.05, 'acc': 0.7052, 'acc_many': 0.8817142857142857, 'acc_medium': 0.7302857142857143, 'acc_few': 0.47}
+{'epoch': 3, 'train_loss': 0.1947212335039094, 'minutes': 11.06, 'acc': 0.732, 'acc_many': 0.8931428571428571, 'acc_medium': 0.7622857142857142, 'acc_few': 0.5086666666666667}
+{'epoch': 4, 'train_loss': 0.09992461841583493, 'minutes': 11.03, 'acc': 0.7696, 'acc_many': 0.9228571428571428, 'acc_medium': 0.8011428571428572, 'acc_few': 0.554}
+{'epoch': 5, 'train_loss': 0.042822751372607416, 'minutes': 11.04, 'acc': 0.7672, 'acc_many': 0.9194285714285715, 'acc_medium': 0.7691428571428571, 'acc_few': 0.5873333333333334}
+{'epoch': 6, 'train_loss': 0.02087899787964974, 'minutes': 11.06, 'acc': 0.7638, 'acc_many': 0.9205714285714286, 'acc_medium': 0.7828571428571428, 'acc_few': 0.5586666666666666}
+{'epoch': 7, 'train_loss': 0.005988627574727475, 'minutes': 10.96, 'acc': 0.7786, 'acc_many': 0.9371428571428572, 'acc_medium': 0.804, 'acc_few': 0.564}
+{'epoch': 8, 'train_loss': 0.00537238422148114, 'minutes': 10.97, 'acc': 0.7762, 'acc_many': 0.9274285714285714, 'acc_medium': 0.8005714285714286, 'acc_few': 0.5713333333333334}
+{'epoch': 9, 'train_loss': 0.0030741382287757177, 'minutes': 10.92, 'acc': 0.7794, 'acc_many': 0.9325714285714286, 'acc_medium': 0.8045714285714286, 'acc_few': 0.5713333333333334}
+{'epoch': 10, 'train_loss': 0.0023096008076488868, 'minutes': 10.91, 'acc': 0.7802, 'acc_many': 0.9325714285714286, 'acc_medium': 0.8062857142857143, 'acc_few': 0.572}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_vitb16_s4
