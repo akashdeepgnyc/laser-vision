@@ -1,0 +1,14 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': '93b79245908ccdbd3b8509b68772606817cb8f89', 'git_dirty': False, 'time': '2026-11-30T09:51:41-0500'}
+10899 training images, 100 classes, per-class 500..5
+LoRA rank 16: 2,436,196 trainable parameters
+{'epoch': 1, 'train_loss': 1.414709241814977, 'minutes': 9.99, 'acc': 0.7094, 'acc_many': 0.8965714285714286, 'acc_medium': 0.7251428571428571, 'acc_few': 0.4726666666666667}
+{'epoch': 2, 'train_loss': 0.46600406853990123, 'minutes': 10.22, 'acc': 0.7188, 'acc_many': 0.868, 'acc_medium': 0.6988571428571428, 'acc_few': 0.568}
+{'epoch': 3, 'train_loss': 0.2515252252707471, 'minutes': 10.05, 'acc': 0.7748, 'acc_many': 0.9091428571428571, 'acc_medium': 0.7714285714285715, 'acc_few': 0.622}
+{'epoch': 4, 'train_loss': 0.1555985790592703, 'minutes': 10.02, 'acc': 0.7782, 'acc_many': 0.9074285714285715, 'acc_medium': 0.7845714285714286, 'acc_few': 0.62}
+{'epoch': 5, 'train_loss': 0.07853446692457734, 'minutes': 9.81, 'acc': 0.7752, 'acc_many': 0.9188571428571428, 'acc_medium': 0.7754285714285715, 'acc_few': 0.6073333333333333}
+{'epoch': 6, 'train_loss': 0.04088681522904297, 'minutes': 9.88, 'acc': 0.7934, 'acc_many': 0.9205714285714286, 'acc_medium': 0.804, 'acc_few': 0.6326666666666667}
+{'epoch': 7, 'train_loss': 0.010918751571396922, 'minutes': 10.04, 'acc': 0.812, 'acc_many': 0.9331428571428572, 'acc_medium': 0.8291428571428572, 'acc_few': 0.6506666666666666}
+{'epoch': 8, 'train_loss': 0.0035740962249289684, 'minutes': 9.88, 'acc': 0.803, 'acc_many': 0.9365714285714286, 'acc_medium': 0.8085714285714286, 'acc_few': 0.6406666666666667}
+{'epoch': 9, 'train_loss': 0.0031819483920383623, 'minutes': 9.9, 'acc': 0.8058, 'acc_many': 0.9337142857142857, 'acc_medium': 0.8165714285714286, 'acc_few': 0.644}
+{'epoch': 10, 'train_loss': 0.002161449375401061, 'minutes': 9.89, 'acc': 0.8058, 'acc_many': 0.9342857142857143, 'acc_medium': 0.816, 'acc_few': 0.644}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_lora16_a16
