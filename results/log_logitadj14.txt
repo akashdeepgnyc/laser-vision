@@ -1,0 +1,43 @@
+LASER edit: layers.23.mlp_in rho 0.05
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 6637.60it/s]
+Using the latest cached version of the dataset since NeelNanda/counterfact-tracing couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /Users/akago/.cache/huggingface/datasets/NeelNanda___counterfact-tracing/default/0.0.0/c945b082ca08d0a8f3ba227fb78404a09614c36e (last modified on Fri Nov 20 07:40:55 2026).
+unedited model:
+  unedited tau 0     select acc   9.30 | report acc  10.10, first-token loss 6.113
+  unedited tau 0.1   select acc  11.55 | report acc  12.25, first-token loss 6.032
+  unedited tau 0.2   select acc  13.40 | report acc  14.20, first-token loss 6.028
+  unedited tau 0.3   select acc  14.67 | report acc  15.47, first-token loss 6.101
+  unedited tau 0.4   select acc  15.43 | report acc  16.20, first-token loss 6.247
+  unedited tau 0.5   select acc  15.17 | report acc  15.38, first-token loss 6.468
+  unedited tau 0.6   select acc  14.70 | report acc  14.40, first-token loss 6.767
+  unedited tau 0.8   select acc  12.07 | report acc  11.38, first-token loss 7.615
+  unedited tau 1.0   select acc   6.88 | report acc   6.98, first-token loss 8.815
+  unedited tau 1.25  select acc   0.88 | report acc   1.27, first-token loss 10.728
+  unedited tau 1.5   select acc   0.03 | report acc   0.18, first-token loss 12.922
+LASER model:
+  LASER    tau 0     select acc  18.22 | report acc  18.95, first-token loss 5.535
+  LASER    tau 0.1   select acc  18.32 | report acc  19.20, first-token loss 5.681
+  LASER    tau 0.2   select acc  18.32 | report acc  18.75, first-token loss 5.860
+  LASER    tau 0.3   select acc  17.88 | report acc  18.27, first-token loss 6.071
+  LASER    tau 0.4   select acc  17.27 | report acc  17.15, first-token loss 6.318
+  LASER    tau 0.5   select acc  16.20 | report acc  15.82, first-token loss 6.602
+  LASER    tau 0.6   select acc  15.22 | report acc  14.77, first-token loss 6.925
+  LASER    tau 0.8   select acc  12.57 | report acc  12.17, first-token loss 7.693
+  LASER    tau 1.0   select acc   8.43 | report acc   8.33, first-token loss 8.625
+  LASER    tau 1.25  select acc   2.25 | report acc   3.15, first-token loss 9.993
+  LASER    tau 1.5   select acc   0.43 | report acc   0.73, first-token loss 11.533
+
+Report half, first-token recall (%), tau chosen on select:
+  unedited                              10.10
+  unedited + adjustment (tau 0.4)       16.20
+  LASER                                 18.95
+  LASER + adjustment (tau 0.1)          19.20
+
+Paired bootstrap on the report half (95% CI, points):
+  adjustment - unedited: +6.10 [+5.27, +6.93]
+  LASER - unedited: +8.85 [+7.95, +9.75]
+  LASER - adjustment: +2.75 [+2.02, +3.55]
+  LASER+adjustment - LASER: +0.25 [-0.07, +0.60]
+
+Share of LASER's gain recovered by logit adjustment alone: 69%
+LOGITADJ_OK results/logitadj_pythia14

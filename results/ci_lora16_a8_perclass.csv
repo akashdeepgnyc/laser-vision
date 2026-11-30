@@ -1,0 +1,401 @@
+config,scale,tau,cls,train_count,acc
+shrink only,0.5,0.0,0,500,100.0
+shrink only,0.5,0.0,1,477,100.0
+shrink only,0.5,0.0,2,456,88.0
+shrink only,0.5,0.0,3,435,98.0
+shrink only,0.5,0.0,4,415,88.0
+shrink only,0.5,0.0,5,396,100.0
+shrink only,0.5,0.0,6,378,100.0
+shrink only,0.5,0.0,7,361,94.0
+shrink only,0.5,0.0,8,345,98.0
+shrink only,0.5,0.0,9,329,98.0
+shrink only,0.5,0.0,10,314,86.0
+shrink only,0.5,0.0,11,300,84.0
+shrink only,0.5,0.0,12,286,98.0
+shrink only,0.5,0.0,13,273,96.0
+shrink only,0.5,0.0,14,261,98.0
+shrink only,0.5,0.0,15,249,94.0
+shrink only,0.5,0.0,16,238,100.0
+shrink only,0.5,0.0,17,227,90.0
+shrink only,0.5,0.0,18,216,98.0
+shrink only,0.5,0.0,19,207,96.0
+shrink only,0.5,0.0,20,197,94.0
+shrink only,0.5,0.0,21,188,100.0
+shrink only,0.5,0.0,22,180,98.0
+shrink only,0.5,0.0,23,172,94.0
+shrink only,0.5,0.0,24,164,94.0
+shrink only,0.5,0.0,25,156,84.0
+shrink only,0.5,0.0,26,149,86.0
+shrink only,0.5,0.0,27,142,94.0
+shrink only,0.5,0.0,28,136,96.0
+shrink only,0.5,0.0,29,130,90.0
+shrink only,0.5,0.0,30,124,94.0
+shrink only,0.5,0.0,31,118,98.0
+shrink only,0.5,0.0,32,113,94.0
+shrink only,0.5,0.0,33,108,78.0
+shrink only,0.5,0.0,34,103,92.0
+shrink only,0.5,0.0,35,98,62.0
+shrink only,0.5,0.0,36,94,98.0
+shrink only,0.5,0.0,37,89,86.0
+shrink only,0.5,0.0,38,85,96.0
+shrink only,0.5,0.0,39,81,98.0
+shrink only,0.5,0.0,40,78,94.0
+shrink only,0.5,0.0,41,74,100.0
+shrink only,0.5,0.0,42,71,92.0
+shrink only,0.5,0.0,43,68,98.0
+shrink only,0.5,0.0,44,65,90.0
+shrink only,0.5,0.0,45,62,84.0
+shrink only,0.5,0.0,46,59,68.0
+shrink only,0.5,0.0,47,56,86.0
+shrink only,0.5,0.0,48,54,94.0
+shrink only,0.5,0.0,49,51,98.0
+shrink only,0.5,0.0,50,49,80.0
+shrink only,0.5,0.0,51,47,96.0
+shrink only,0.5,0.0,52,45,64.0
+shrink only,0.5,0.0,53,42,98.0
+shrink only,0.5,0.0,54,41,96.0
+shrink only,0.5,0.0,55,39,60.0
+shrink only,0.5,0.0,56,37,88.0
+shrink only,0.5,0.0,57,35,88.0
+shrink only,0.5,0.0,58,34,96.0
+shrink only,0.5,0.0,59,32,64.0
+shrink only,0.5,0.0,60,31,74.0
+shrink only,0.5,0.0,61,29,60.0
+shrink only,0.5,0.0,62,28,80.0
+shrink only,0.5,0.0,63,27,72.0
+shrink only,0.5,0.0,64,25,74.0
+shrink only,0.5,0.0,65,24,88.0
+shrink only,0.5,0.0,66,23,82.0
+shrink only,0.5,0.0,67,22,84.0
+shrink only,0.5,0.0,68,21,88.0
+shrink only,0.5,0.0,69,20,88.0
+shrink only,0.5,0.0,70,19,84.0
+shrink only,0.5,0.0,71,18,80.0
+shrink only,0.5,0.0,72,18,62.0
+shrink only,0.5,0.0,73,17,76.0
+shrink only,0.5,0.0,74,16,44.0
+shrink only,0.5,0.0,75,15,96.0
+shrink only,0.5,0.0,76,15,86.0
+shrink only,0.5,0.0,77,14,82.0
+shrink only,0.5,0.0,78,13,92.0
+shrink only,0.5,0.0,79,13,86.0
+shrink only,0.5,0.0,80,12,64.0
+shrink only,0.5,0.0,81,12,38.0
+shrink only,0.5,0.0,82,11,94.0
+shrink only,0.5,0.0,83,11,70.0
+shrink only,0.5,0.0,84,10,62.0
+shrink only,0.5,0.0,85,10,92.0
+shrink only,0.5,0.0,86,9,82.0
+shrink only,0.5,0.0,87,9,84.0
+shrink only,0.5,0.0,88,8,82.0
+shrink only,0.5,0.0,89,8,92.0
+shrink only,0.5,0.0,90,8,68.0
+shrink only,0.5,0.0,91,7,54.0
+shrink only,0.5,0.0,92,7,80.0
+shrink only,0.5,0.0,93,7,64.0
+shrink only,0.5,0.0,94,6,78.0
+shrink only,0.5,0.0,95,6,50.0
+shrink only,0.5,0.0,96,6,14.000000000000002
+shrink only,0.5,0.0,97,5,88.0
+shrink only,0.5,0.0,98,5,14.000000000000002
+shrink only,0.5,0.0,99,5,62.0
+logit adjustment only,1.0,2.0,0,500,98.0
+logit adjustment only,1.0,2.0,1,477,98.0
+logit adjustment only,1.0,2.0,2,456,88.0
+logit adjustment only,1.0,2.0,3,435,88.0
+logit adjustment only,1.0,2.0,4,415,88.0
+logit adjustment only,1.0,2.0,5,396,98.0
+logit adjustment only,1.0,2.0,6,378,98.0
+logit adjustment only,1.0,2.0,7,361,88.0
+logit adjustment only,1.0,2.0,8,345,98.0
+logit adjustment only,1.0,2.0,9,329,94.0
+logit adjustment only,1.0,2.0,10,314,76.0
+logit adjustment only,1.0,2.0,11,300,82.0
+logit adjustment only,1.0,2.0,12,286,96.0
+logit adjustment only,1.0,2.0,13,273,94.0
+logit adjustment only,1.0,2.0,14,261,96.0
+logit adjustment only,1.0,2.0,15,249,92.0
+logit adjustment only,1.0,2.0,16,238,98.0
+logit adjustment only,1.0,2.0,17,227,90.0
+logit adjustment only,1.0,2.0,18,216,96.0
+logit adjustment only,1.0,2.0,19,207,94.0
+logit adjustment only,1.0,2.0,20,197,94.0
+logit adjustment only,1.0,2.0,21,188,100.0
+logit adjustment only,1.0,2.0,22,180,98.0
+logit adjustment only,1.0,2.0,23,172,86.0
+logit adjustment only,1.0,2.0,24,164,94.0
+logit adjustment only,1.0,2.0,25,156,82.0
+logit adjustment only,1.0,2.0,26,149,82.0
+logit adjustment only,1.0,2.0,27,142,94.0
+logit adjustment only,1.0,2.0,28,136,96.0
+logit adjustment only,1.0,2.0,29,130,86.0
+logit adjustment only,1.0,2.0,30,124,98.0
+logit adjustment only,1.0,2.0,31,118,96.0
+logit adjustment only,1.0,2.0,32,113,94.0
+logit adjustment only,1.0,2.0,33,108,66.0
+logit adjustment only,1.0,2.0,34,103,90.0
+logit adjustment only,1.0,2.0,35,98,74.0
+logit adjustment only,1.0,2.0,36,94,96.0
+logit adjustment only,1.0,2.0,37,89,84.0
+logit adjustment only,1.0,2.0,38,85,92.0
+logit adjustment only,1.0,2.0,39,81,96.0
+logit adjustment only,1.0,2.0,40,78,92.0
+logit adjustment only,1.0,2.0,41,74,100.0
+logit adjustment only,1.0,2.0,42,71,86.0
+logit adjustment only,1.0,2.0,43,68,98.0
+logit adjustment only,1.0,2.0,44,65,88.0
+logit adjustment only,1.0,2.0,45,62,90.0
+logit adjustment only,1.0,2.0,46,59,68.0
+logit adjustment only,1.0,2.0,47,56,72.0
+logit adjustment only,1.0,2.0,48,54,96.0
+logit adjustment only,1.0,2.0,49,51,100.0
+logit adjustment only,1.0,2.0,50,49,72.0
+logit adjustment only,1.0,2.0,51,47,94.0
+logit adjustment only,1.0,2.0,52,45,74.0
+logit adjustment only,1.0,2.0,53,42,94.0
+logit adjustment only,1.0,2.0,54,41,92.0
+logit adjustment only,1.0,2.0,55,39,68.0
+logit adjustment only,1.0,2.0,56,37,96.0
+logit adjustment only,1.0,2.0,57,35,88.0
+logit adjustment only,1.0,2.0,58,34,98.0
+logit adjustment only,1.0,2.0,59,32,66.0
+logit adjustment only,1.0,2.0,60,31,80.0
+logit adjustment only,1.0,2.0,61,29,76.0
+logit adjustment only,1.0,2.0,62,28,78.0
+logit adjustment only,1.0,2.0,63,27,82.0
+logit adjustment only,1.0,2.0,64,25,76.0
+logit adjustment only,1.0,2.0,65,24,92.0
+logit adjustment only,1.0,2.0,66,23,88.0
+logit adjustment only,1.0,2.0,67,22,88.0
+logit adjustment only,1.0,2.0,68,21,98.0
+logit adjustment only,1.0,2.0,69,20,92.0
+logit adjustment only,1.0,2.0,70,19,86.0
+logit adjustment only,1.0,2.0,71,18,88.0
+logit adjustment only,1.0,2.0,72,18,78.0
+logit adjustment only,1.0,2.0,73,17,82.0
+logit adjustment only,1.0,2.0,74,16,70.0
+logit adjustment only,1.0,2.0,75,15,96.0
+logit adjustment only,1.0,2.0,76,15,92.0
+logit adjustment only,1.0,2.0,77,14,90.0
+logit adjustment only,1.0,2.0,78,13,92.0
+logit adjustment only,1.0,2.0,79,13,90.0
+logit adjustment only,1.0,2.0,80,12,72.0
+logit adjustment only,1.0,2.0,81,12,56.00000000000001
+logit adjustment only,1.0,2.0,82,11,96.0
+logit adjustment only,1.0,2.0,83,11,78.0
+logit adjustment only,1.0,2.0,84,10,82.0
+logit adjustment only,1.0,2.0,85,10,100.0
+logit adjustment only,1.0,2.0,86,9,96.0
+logit adjustment only,1.0,2.0,87,9,96.0
+logit adjustment only,1.0,2.0,88,8,90.0
+logit adjustment only,1.0,2.0,89,8,96.0
+logit adjustment only,1.0,2.0,90,8,84.0
+logit adjustment only,1.0,2.0,91,7,94.0
+logit adjustment only,1.0,2.0,92,7,84.0
+logit adjustment only,1.0,2.0,93,7,70.0
+logit adjustment only,1.0,2.0,94,6,100.0
+logit adjustment only,1.0,2.0,95,6,80.0
+logit adjustment only,1.0,2.0,96,6,44.0
+logit adjustment only,1.0,2.0,97,5,92.0
+logit adjustment only,1.0,2.0,98,5,72.0
+logit adjustment only,1.0,2.0,99,5,70.0
+both,0.7,2.0,0,500,94.0
+both,0.7,2.0,1,477,98.0
+both,0.7,2.0,2,456,78.0
+both,0.7,2.0,3,435,86.0
+both,0.7,2.0,4,415,88.0
+both,0.7,2.0,5,396,96.0
+both,0.7,2.0,6,378,98.0
+both,0.7,2.0,7,361,88.0
+both,0.7,2.0,8,345,98.0
+both,0.7,2.0,9,329,90.0
+both,0.7,2.0,10,314,74.0
+both,0.7,2.0,11,300,76.0
+both,0.7,2.0,12,286,96.0
+both,0.7,2.0,13,273,94.0
+both,0.7,2.0,14,261,94.0
+both,0.7,2.0,15,249,92.0
+both,0.7,2.0,16,238,98.0
+both,0.7,2.0,17,227,88.0
+both,0.7,2.0,18,216,98.0
+both,0.7,2.0,19,207,94.0
+both,0.7,2.0,20,197,96.0
+both,0.7,2.0,21,188,100.0
+both,0.7,2.0,22,180,98.0
+both,0.7,2.0,23,172,82.0
+both,0.7,2.0,24,164,98.0
+both,0.7,2.0,25,156,86.0
+both,0.7,2.0,26,149,80.0
+both,0.7,2.0,27,142,92.0
+both,0.7,2.0,28,136,96.0
+both,0.7,2.0,29,130,84.0
+both,0.7,2.0,30,124,96.0
+both,0.7,2.0,31,118,98.0
+both,0.7,2.0,32,113,92.0
+both,0.7,2.0,33,108,62.0
+both,0.7,2.0,34,103,92.0
+both,0.7,2.0,35,98,74.0
+both,0.7,2.0,36,94,94.0
+both,0.7,2.0,37,89,84.0
+both,0.7,2.0,38,85,94.0
+both,0.7,2.0,39,81,96.0
+both,0.7,2.0,40,78,94.0
+both,0.7,2.0,41,74,100.0
+both,0.7,2.0,42,71,90.0
+both,0.7,2.0,43,68,98.0
+both,0.7,2.0,44,65,90.0
+both,0.7,2.0,45,62,90.0
+both,0.7,2.0,46,59,74.0
+both,0.7,2.0,47,56,74.0
+both,0.7,2.0,48,54,94.0
+both,0.7,2.0,49,51,100.0
+both,0.7,2.0,50,49,74.0
+both,0.7,2.0,51,47,94.0
+both,0.7,2.0,52,45,68.0
+both,0.7,2.0,53,42,96.0
+both,0.7,2.0,54,41,94.0
+both,0.7,2.0,55,39,68.0
+both,0.7,2.0,56,37,94.0
+both,0.7,2.0,57,35,88.0
+both,0.7,2.0,58,34,98.0
+both,0.7,2.0,59,32,64.0
+both,0.7,2.0,60,31,80.0
+both,0.7,2.0,61,29,84.0
+both,0.7,2.0,62,28,76.0
+both,0.7,2.0,63,27,84.0
+both,0.7,2.0,64,25,74.0
+both,0.7,2.0,65,24,92.0
+both,0.7,2.0,66,23,88.0
+both,0.7,2.0,67,22,90.0
+both,0.7,2.0,68,21,100.0
+both,0.7,2.0,69,20,94.0
+both,0.7,2.0,70,19,90.0
+both,0.7,2.0,71,18,90.0
+both,0.7,2.0,72,18,80.0
+both,0.7,2.0,73,17,80.0
+both,0.7,2.0,74,16,74.0
+both,0.7,2.0,75,15,96.0
+both,0.7,2.0,76,15,96.0
+both,0.7,2.0,77,14,96.0
+both,0.7,2.0,78,13,92.0
+both,0.7,2.0,79,13,92.0
+both,0.7,2.0,80,12,80.0
+both,0.7,2.0,81,12,70.0
+both,0.7,2.0,82,11,96.0
+both,0.7,2.0,83,11,80.0
+both,0.7,2.0,84,10,80.0
+both,0.7,2.0,85,10,100.0
+both,0.7,2.0,86,9,96.0
+both,0.7,2.0,87,9,94.0
+both,0.7,2.0,88,8,92.0
+both,0.7,2.0,89,8,98.0
+both,0.7,2.0,90,8,86.0
+both,0.7,2.0,91,7,96.0
+both,0.7,2.0,92,7,86.0
+both,0.7,2.0,93,7,76.0
+both,0.7,2.0,94,6,100.0
+both,0.7,2.0,95,6,88.0
+both,0.7,2.0,96,6,54.0
+both,0.7,2.0,97,5,94.0
+both,0.7,2.0,98,5,74.0
+both,0.7,2.0,99,5,74.0
+fine-tuned as is,1.0,0.0,0,500,100.0
+fine-tuned as is,1.0,0.0,1,477,100.0
+fine-tuned as is,1.0,0.0,2,456,98.0
+fine-tuned as is,1.0,0.0,3,435,98.0
+fine-tuned as is,1.0,0.0,4,415,92.0
+fine-tuned as is,1.0,0.0,5,396,98.0
+fine-tuned as is,1.0,0.0,6,378,100.0
+fine-tuned as is,1.0,0.0,7,361,94.0
+fine-tuned as is,1.0,0.0,8,345,98.0
+fine-tuned as is,1.0,0.0,9,329,98.0
+fine-tuned as is,1.0,0.0,10,314,84.0
+fine-tuned as is,1.0,0.0,11,300,92.0
+fine-tuned as is,1.0,0.0,12,286,100.0
+fine-tuned as is,1.0,0.0,13,273,96.0
+fine-tuned as is,1.0,0.0,14,261,100.0
+fine-tuned as is,1.0,0.0,15,249,92.0
+fine-tuned as is,1.0,0.0,16,238,100.0
+fine-tuned as is,1.0,0.0,17,227,90.0
+fine-tuned as is,1.0,0.0,18,216,100.0
+fine-tuned as is,1.0,0.0,19,207,96.0
+fine-tuned as is,1.0,0.0,20,197,96.0
+fine-tuned as is,1.0,0.0,21,188,100.0
+fine-tuned as is,1.0,0.0,22,180,98.0
+fine-tuned as is,1.0,0.0,23,172,96.0
+fine-tuned as is,1.0,0.0,24,164,94.0
+fine-tuned as is,1.0,0.0,25,156,80.0
+fine-tuned as is,1.0,0.0,26,149,84.0
+fine-tuned as is,1.0,0.0,27,142,94.0
+fine-tuned as is,1.0,0.0,28,136,98.0
+fine-tuned as is,1.0,0.0,29,130,86.0
+fine-tuned as is,1.0,0.0,30,124,98.0
+fine-tuned as is,1.0,0.0,31,118,98.0
+fine-tuned as is,1.0,0.0,32,113,94.0
+fine-tuned as is,1.0,0.0,33,108,76.0
+fine-tuned as is,1.0,0.0,34,103,90.0
+fine-tuned as is,1.0,0.0,35,98,68.0
+fine-tuned as is,1.0,0.0,36,94,96.0
+fine-tuned as is,1.0,0.0,37,89,84.0
+fine-tuned as is,1.0,0.0,38,85,92.0
+fine-tuned as is,1.0,0.0,39,81,98.0
+fine-tuned as is,1.0,0.0,40,78,92.0
+fine-tuned as is,1.0,0.0,41,74,100.0
+fine-tuned as is,1.0,0.0,42,71,86.0
+fine-tuned as is,1.0,0.0,43,68,94.0
+fine-tuned as is,1.0,0.0,44,65,86.0
+fine-tuned as is,1.0,0.0,45,62,88.0
+fine-tuned as is,1.0,0.0,46,59,62.0
+fine-tuned as is,1.0,0.0,47,56,74.0
+fine-tuned as is,1.0,0.0,48,54,96.0
+fine-tuned as is,1.0,0.0,49,51,100.0
+fine-tuned as is,1.0,0.0,50,49,76.0
+fine-tuned as is,1.0,0.0,51,47,92.0
+fine-tuned as is,1.0,0.0,52,45,76.0
+fine-tuned as is,1.0,0.0,53,42,94.0
+fine-tuned as is,1.0,0.0,54,41,94.0
+fine-tuned as is,1.0,0.0,55,39,52.0
+fine-tuned as is,1.0,0.0,56,37,98.0
+fine-tuned as is,1.0,0.0,57,35,86.0
+fine-tuned as is,1.0,0.0,58,34,98.0
+fine-tuned as is,1.0,0.0,59,32,66.0
+fine-tuned as is,1.0,0.0,60,31,76.0
+fine-tuned as is,1.0,0.0,61,29,44.0
+fine-tuned as is,1.0,0.0,62,28,82.0
+fine-tuned as is,1.0,0.0,63,27,78.0
+fine-tuned as is,1.0,0.0,64,25,68.0
+fine-tuned as is,1.0,0.0,65,24,88.0
+fine-tuned as is,1.0,0.0,66,23,86.0
+fine-tuned as is,1.0,0.0,67,22,82.0
+fine-tuned as is,1.0,0.0,68,21,90.0
+fine-tuned as is,1.0,0.0,69,20,86.0
+fine-tuned as is,1.0,0.0,70,19,84.0
+fine-tuned as is,1.0,0.0,71,18,66.0
+fine-tuned as is,1.0,0.0,72,18,56.00000000000001
+fine-tuned as is,1.0,0.0,73,17,70.0
+fine-tuned as is,1.0,0.0,74,16,46.0
+fine-tuned as is,1.0,0.0,75,15,90.0
+fine-tuned as is,1.0,0.0,76,15,84.0
+fine-tuned as is,1.0,0.0,77,14,80.0
+fine-tuned as is,1.0,0.0,78,13,86.0
+fine-tuned as is,1.0,0.0,79,13,86.0
+fine-tuned as is,1.0,0.0,80,12,56.00000000000001
+fine-tuned as is,1.0,0.0,81,12,38.0
+fine-tuned as is,1.0,0.0,82,11,90.0
+fine-tuned as is,1.0,0.0,83,11,68.0
+fine-tuned as is,1.0,0.0,84,10,60.0
+fine-tuned as is,1.0,0.0,85,10,96.0
+fine-tuned as is,1.0,0.0,86,9,80.0
+fine-tuned as is,1.0,0.0,87,9,82.0
+fine-tuned as is,1.0,0.0,88,8,76.0
+fine-tuned as is,1.0,0.0,89,8,80.0
+fine-tuned as is,1.0,0.0,90,8,64.0
+fine-tuned as is,1.0,0.0,91,7,60.0
+fine-tuned as is,1.0,0.0,92,7,76.0
+fine-tuned as is,1.0,0.0,93,7,62.0
+fine-tuned as is,1.0,0.0,94,6,76.0
+fine-tuned as is,1.0,0.0,95,6,40.0
+fine-tuned as is,1.0,0.0,96,6,16.0
+fine-tuned as is,1.0,0.0,97,5,80.0
+fine-tuned as is,1.0,0.0,98,5,14.000000000000002
+fine-tuned as is,1.0,0.0,99,5,56.00000000000001
