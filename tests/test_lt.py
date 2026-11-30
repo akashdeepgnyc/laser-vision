@@ -39,3 +39,10 @@ def test_finetune_sweep_analyze(tmp_path):
         "--batch", "8", "--out", str(res))
     s = _py("scripts/analyze_lt.py", "--results", str(res), "--data", str(out / "test"))
     assert "ANALYZE_OK" in s
+
+
+def test_decay_to_pretrained_runs(tmp_path):
+    out = tmp_path / "d"
+    s = _py("scripts/finetune_lt.py", "--fake", "--model", "vit_tiny_patch16_224", "--epochs", "1",
+            "--batch", "16", "--imbalance", "10", "--decay-to-pretrained", "3", "--out", str(out))
+    assert "FINETUNE_OK" in s

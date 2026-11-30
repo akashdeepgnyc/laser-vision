@@ -56,6 +56,9 @@ def main():
     ap.add_argument("--save-every", type=int, default=0, help="also save weights every N epochs (for spectral dynamics)")
     ap.add_argument("--lora", type=int, default=0, help="train LoRA adapters of this rank (+ head) instead of all weights")
     ap.add_argument("--lora-alpha", type=float, default=None, help="default 2 x rank")
+    ap.add_argument("--decay-to-pretrained", type=float, default=0.0,
+                    help="after each step, pull every non-head weight toward its pretrained value: "
+                         "w -= lr * g * (w - w_pretrained) (decoupled, like AdamW's decay; 0 = off)")
     ap.add_argument("--fake", action="store_true", help="tiny random data and random-init model (tests)")
     a = ap.parse_args()
     out = Path(a.out).expanduser()
@@ -112,6 +115,9 @@ def main():
     else:
         params = list(model.parameters())
     opt = torch.optim.AdamW(params, lr=a.lr, weight_decay=a.wd)
+    head_ids = {id(p) for p in model.get_classifier().parameters()}
+    anchor = [(p, p.detach().clone()) for p in model.parameters()
+              if a.decay_to_pretrained and not a.lora and id(p) not in head_ids]
     steps_per_epoch = math.ceil(len(ytr) / a.batch)
     total, warm = a.epochs * steps_per_epoch, steps_per_epoch
     sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1.0, (s + 1) / warm) *
@@ -153,6 +159,11 @@ def main():
             opt.zero_grad(set_to_none=True)
             loss.backward()
             opt.step()
+            if anchor:
+                with torch.no_grad():
+                    f = sched.get_last_lr()[0] * a.decay_to_pretrained
+                    for p, p0 in anchor:
+                        p.sub_(f * (p - p0))
             sched.step()
             tot += loss.item()
         ev = evaluate()
