@@ -1,0 +1,13 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': '93c65ec0af71d7d10bc3292f11227cf6e73e91b7', 'git_dirty': True, 'time': '2026-12-01T06:58:32-0500'}
+10899 training images, 100 classes, per-class 500..5
+{'epoch': 1, 'train_loss': 1.7089626525591546, 'minutes': 17.19, 'acc': 0.664, 'acc_many': 0.864, 'acc_medium': 0.7062857142857143, 'acc_few': 0.38133333333333336}
+{'epoch': 2, 'train_loss': 0.4373948885198912, 'minutes': 19.19, 'acc': 0.7198, 'acc_many': 0.8891428571428571, 'acc_medium': 0.7234285714285714, 'acc_few': 0.518}
+{'epoch': 3, 'train_loss': 0.19618194630981323, 'minutes': 19.18, 'acc': 0.7418, 'acc_many': 0.8897142857142857, 'acc_medium': 0.7548571428571429, 'acc_few': 0.554}
+{'epoch': 4, 'train_loss': 0.09859384639499999, 'minutes': 16.64, 'acc': 0.7702, 'acc_many': 0.9057142857142857, 'acc_medium': 0.7908571428571428, 'acc_few': 0.588}
+{'epoch': 5, 'train_loss': 0.04407622042293674, 'minutes': 17.05, 'acc': 0.7852, 'acc_many': 0.9177142857142857, 'acc_medium': 0.8005714285714286, 'acc_few': 0.6126666666666667}
+{'epoch': 6, 'train_loss': 0.020304539601920756, 'minutes': 16.99, 'acc': 0.7906, 'acc_many': 0.9274285714285714, 'acc_medium': 0.812, 'acc_few': 0.606}
+{'epoch': 7, 'train_loss': 0.0069947552573122905, 'minutes': 16.72, 'acc': 0.786, 'acc_many': 0.9325714285714286, 'acc_medium': 0.8062857142857143, 'acc_few': 0.5913333333333334}
+{'epoch': 8, 'train_loss': 0.0027946639427767735, 'minutes': 16.79, 'acc': 0.7948, 'acc_many': 0.9348571428571428, 'acc_medium': 0.8194285714285714, 'acc_few': 0.6026666666666667}
+{'epoch': 9, 'train_loss': 0.0026081074542151574, 'minutes': 34.87, 'acc': 0.7968, 'acc_many': 0.9348571428571428, 'acc_medium': 0.8217142857142857, 'acc_few': 0.6066666666666667}
+{'epoch': 10, 'train_loss': 0.0018114023853012817, 'minutes': 11.73, 'acc': 0.7966, 'acc_many': 0.9348571428571428, 'acc_medium': 0.8211428571428572, 'acc_few': 0.6066666666666667}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_vitb16_dp3
