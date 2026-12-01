@@ -1,0 +1,13 @@
+ENV {'host': 'Mac.lan', 'slurm_job': None, 'slurm_account': None, 'gpu': 'Apple MPS', 'torch': '2.6.0', 'git_commit': 'ad682579780ac26fe1d3fc5a8a6bdc0f2a2ec15d', 'git_dirty': True, 'time': '2026-12-01T10:16:18-0500'}
+10899 training images, 100 classes, per-class 500..5
+{'epoch': 1, 'train_loss': 1.7152629637997872, 'minutes': 12.5, 'acc': 0.6842, 'acc_many': 0.8685714285714285, 'acc_medium': 0.7451428571428571, 'acc_few': 0.398}
+{'epoch': 2, 'train_loss': 0.4383768659423698, 'minutes': 12.44, 'acc': 0.7422, 'acc_many': 0.892, 'acc_medium': 0.756, 'acc_few': 0.5513333333333333}
+{'epoch': 3, 'train_loss': 0.21912960798269318, 'minutes': 11.25, 'acc': 0.7458, 'acc_many': 0.8977142857142857, 'acc_medium': 0.7674285714285715, 'acc_few': 0.5433333333333333}
+{'epoch': 4, 'train_loss': 0.09842558098885933, 'minutes': 11.29, 'acc': 0.7668, 'acc_many': 0.9142857142857143, 'acc_medium': 0.7674285714285715, 'acc_few': 0.594}
+{'epoch': 5, 'train_loss': 0.05739819338269357, 'minutes': 11.28, 'acc': 0.786, 'acc_many': 0.9268571428571428, 'acc_medium': 0.7874285714285715, 'acc_few': 0.62}
+{'epoch': 6, 'train_loss': 0.025028824930310063, 'minutes': 11.67, 'acc': 0.7928, 'acc_many': 0.9297142857142857, 'acc_medium': 0.8034285714285714, 'acc_few': 0.6206666666666667}
+{'epoch': 7, 'train_loss': 0.010640249918576854, 'minutes': 11.15, 'acc': 0.8064, 'acc_many': 0.9422857142857143, 'acc_medium': 0.8177142857142857, 'acc_few': 0.6346666666666667}
+{'epoch': 8, 'train_loss': 0.0060434491828335254, 'minutes': 11.12, 'acc': 0.807, 'acc_many': 0.9411428571428572, 'acc_medium': 0.824, 'acc_few': 0.6306666666666667}
+{'epoch': 9, 'train_loss': 0.003819025242482681, 'minutes': 11.13, 'acc': 0.8102, 'acc_many': 0.9451428571428572, 'acc_medium': 0.8245714285714286, 'acc_few': 0.636}
+{'epoch': 10, 'train_loss': 0.0032921023520059295, 'minutes': 11.21, 'acc': 0.811, 'acc_many': 0.9457142857142857, 'acc_medium': 0.8245714285714286, 'acc_few': 0.638}
+FINETUNE_OK /Users/akago/data/laser-vision/cifar100lt_vitb16_dp10
