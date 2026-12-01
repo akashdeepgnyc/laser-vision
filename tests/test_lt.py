@@ -46,3 +46,10 @@ def test_decay_to_pretrained_runs(tmp_path):
     s = _py("scripts/finetune_lt.py", "--fake", "--model", "vit_tiny_patch16_224", "--epochs", "1",
             "--batch", "16", "--imbalance", "10", "--decay-to-pretrained", "3", "--out", str(out))
     assert "FINETUNE_OK" in s
+
+
+def test_decay_to_pretrained_runs(tmp_path):
+    out = tmp_path / "d"
+    s = _py("scripts/finetune_lt.py", "--fake", "--model", "vit_tiny_patch16_224", "--epochs", "1",
+            "--batch", "16", "--imbalance", "10", "--decay-to-pretrained", "3", "--out", str(out))
+    assert "FINETUNE_OK" in s
