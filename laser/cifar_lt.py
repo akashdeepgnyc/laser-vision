@@ -47,3 +47,40 @@ def fake_cifar(n_classes: int = 4, per_class: int = 30, test_per_class: int = 6,
     xtr, ytr = make(per_class)
     xte, yte = make(test_per_class)
     return xtr, ytr, xte, yte, [f"class{i}" for i in range(n_classes)]
+
+
+# ---------------------------------------------------------------- CIFAR-10N (Wei et al., ICLR 2022)
+CIFAR10N_URL = "https://github.com/UCSC-REAL/cifar-10-100n/raw/main/data/CIFAR-10_human.pt"
+
+
+def load_cifar10n(root: str, noise: str = "worse"):
+    """CIFAR-10 with real human label noise. Returns (train_images uint8 NHWC, noisy_labels,
+    clean_labels, test_images, test_labels, class_names). noise: worse (~40% wrong), aggre (~9%),
+    random1/2/3 (~17-18%). The CIFAR-10N file lists labels in torchvision's training order."""
+    import urllib.request
+    from pathlib import Path
+
+    import torch
+    from torchvision.datasets import CIFAR10
+    tr = CIFAR10(root, train=True, download=True)
+    te = CIFAR10(root, train=False, download=True)
+    f = Path(root) / "CIFAR-10_human.pt"
+    if not f.exists():
+        req = urllib.request.Request(CIFAR10N_URL, headers={"User-Agent": "Mozilla/5.0 laser-vision-research"})
+        f.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+    lab = torch.load(f, weights_only=False)
+    key = {"worse": "worse_label", "aggre": "aggre_label", "random1": "random_label1",
+           "random2": "random_label2", "random3": "random_label3"}[noise]
+    clean, noisy = np.asarray(lab["clean_label"]).astype(int), np.asarray(lab[key]).astype(int)
+    assert np.array_equal(clean, np.array(tr.targets)), "CIFAR-10N labels are not in torchvision order"
+    return tr.data, noisy, clean, te.data, np.array(te.targets), tr.classes
+
+
+def fake_noise(clean: np.ndarray, rate: float = 0.4, seed: int = 0) -> np.ndarray:
+    """Tests only: replace a fraction of labels with a different random class."""
+    rng = np.random.default_rng(seed)
+    k = int(clean.max()) + 1
+    noisy = clean.copy()
+    flip = rng.random(len(clean)) < rate
+    noisy[flip] = (clean[flip] + rng.integers(1, k, flip.sum())) % k
+    return noisy

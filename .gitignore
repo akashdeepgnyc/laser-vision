@@ -5,3 +5,4 @@ __pycache__/
 results/
 *.out
 *.npy
+.DS_Store

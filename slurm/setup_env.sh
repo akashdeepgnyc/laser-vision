@@ -16,7 +16,7 @@ export UV_INSTALL_DIR=/ext3/.uv UV_NO_MODIFY_PATH=1 UV_PYTHON_INSTALL_DIR=/ext3/
 export UV_PROJECT_ENVIRONMENT=/ext3/.venv UV_CACHE_DIR=/ext3/.cache/uv UV_LINK_MODE=copy
 [ -x /ext3/.uv/uv ] || { curl -fLsS https://astral.sh/uv/install.sh -o /ext3/install-uv.sh && sh /ext3/install-uv.sh; }
 cd '$REPO'
-/ext3/.uv/uv sync --frozen --python 3.12   # exact versions from uv.lock
+/ext3/.uv/uv lock --python 3.12 && /ext3/.uv/uv sync --python 3.12   # exact versions from uv.lock
 /ext3/.venv/bin/python -c 'import torch, timm, open_clip; print(torch.__version__, timm.__version__)'
 /ext3/.venv/bin/python -m pytest -q
 export HF_HOME='$HF_HOME'

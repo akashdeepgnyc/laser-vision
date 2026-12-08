@@ -38,7 +38,7 @@ def low_rank(W: torch.Tensor, rho: float, mode: str = "top", seed: int = 0) -> t
     if mode not in MODES:
         raise ValueError(f"mode must be one of {MODES}")
     device = W.device
-    W32 = W.float().cpu()  # SVD/QR on CPU: not all are implemented on Apple-Silicon GPUs (MPS)
+    W32 = W.float() if W.is_cuda else W.float().cpu()  # CUDA: SVD on GPU; MPS lacks some ops -> CPU
     k = kept_rank(tuple(W32.shape), rho)
     if mode == "prune":
         m, n = W32.shape
@@ -49,7 +49,7 @@ def low_rank(W: torch.Tensor, rho: float, mode: str = "top", seed: int = 0) -> t
         return (W32 * (W32.abs() >= thr)).to(device)
     if mode == "random":
         g = torch.Generator(device="cpu").manual_seed(seed)
-        G = torch.randn(W32.shape[1], k, generator=g)
+        G = torch.randn(W32.shape[1], k, generator=g).to(W32.device)
         Q, _ = torch.linalg.qr(G)  # n x k, orthonormal columns
         return (W32 @ Q @ Q.T).to(device)
     U, S, Vh = torch.linalg.svd(W32, full_matrices=False)

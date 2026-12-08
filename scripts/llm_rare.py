@@ -55,7 +55,7 @@ if a.fake:
 else:
     from transformers import AutoModelForCausalLM, AutoTokenizer
     tok = AutoTokenizer.from_pretrained(a.model)
-    model = AutoModelForCausalLM.from_pretrained(a.model)
+    model = AutoModelForCausalLM.from_pretrained(a.model, torch_dtype=torch.float16 if torch.cuda.is_available() else None)
     encode = lambda s: tok(s, add_special_tokens=False)["input_ids"]; eos = tok.eos_token_id or 0
 model = model.eval().to(dev)
 if dev != "cpu":

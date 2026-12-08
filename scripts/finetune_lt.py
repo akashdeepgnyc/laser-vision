@@ -45,7 +45,10 @@ def augment(x: torch.Tensor, g: torch.Generator) -> torch.Tensor:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
-    ap.add_argument("--data-root", default="~/data/laser-vision/cifar100")
+    ap.add_argument("--dataset", default="cifar100lt", choices=["cifar100lt", "cifar10n"],
+                    help="cifar10n = all of CIFAR-10 with human noisy labels (no long tail)")
+    ap.add_argument("--noise", default="worse", help="CIFAR-10N label set: worse | aggre | random1..3")
+    ap.add_argument("--data-root", default=None, help="default ~/data/laser-vision/<cifar100|cifar10>")
     ap.add_argument("--model", default="vit_base_patch16_224.augreg2_in21k_ft_in1k", help="timm name")
     ap.add_argument("--imbalance", type=float, default=100.0)
     ap.add_argument("--epochs", type=int, default=10)
@@ -69,12 +72,22 @@ def main():
     print("ENV", env, flush=True)
 
     # Data
+    noisy = a.dataset == "cifar10n"
+    root = str(Path(a.data_root or f"~/data/laser-vision/{'cifar10' if noisy else 'cifar100'}").expanduser())
     if a.fake:
         xtr, ytr, xte, yte, names = cifar_lt.fake_cifar()
+        if noisy:
+            yclean, ytr = ytr, cifar_lt.fake_noise(ytr)
+    elif noisy:
+        xtr, ytr, yclean, xte, yte, names = cifar_lt.load_cifar10n(root, a.noise)
     else:
-        xtr, ytr, xte, yte, names = cifar_lt.load_cifar100(str(Path(a.data_root).expanduser()))
-    keep = cifar_lt.lt_indices(ytr, a.imbalance, a.seed)
-    xtr, ytr = xtr[keep], ytr[keep]
+        xtr, ytr, xte, yte, names = cifar_lt.load_cifar100(root)
+    if noisy:   # train on every image with its noisy label; keep both label sets for the analysis
+        np.savez(out / "train_labels.npz", noisy=ytr, clean=yclean, noise=a.noise)
+        print(f"label noise ({a.noise}): {(ytr != yclean).mean() * 100:.1f}% of training labels are wrong", flush=True)
+    else:
+        keep = cifar_lt.lt_indices(ytr, a.imbalance, a.seed)
+        xtr, ytr = xtr[keep], ytr[keep]
     n_cls = len(names)
     counts = np.bincount(ytr, minlength=n_cls)
     print(f"{len(ytr)} training images, {n_cls} classes, per-class {counts.max()}..{counts.min()}", flush=True)
@@ -97,7 +110,7 @@ def main():
     np.save(test_dir / "labels.npy", yte.astype(np.int64))
     pre = models.Preprocess(size, 1.0, "bilinear", tuple(cfg["mean"]), tuple(cfg["std"]))
     (test_dir / "meta.json").write_text(json.dumps(dict(
-        source="cifar100-test" if not a.fake else "fake", n=len(yte), preprocess=pre.__dict__,
+        source=("cifar10-test" if noisy else "cifar100-test") if not a.fake else "fake", dataset=a.dataset, n=len(yte), preprocess=pre.__dict__,
         preprocess_key=pre.key, classes=names, train_counts=counts.tolist(), imbalance=a.imbalance)))
     data.write_splits(test_dir, yte)
     sel = np.array(json.loads((test_dir / "splits.json").read_text())["select"])
@@ -155,7 +168,8 @@ def main():
         for s in range(steps_per_epoch):
             idx = order[s * a.batch:(s + 1) * a.batch]
             x = (resize(augment(xtr_d[idx], g), size) - mean) / std
-            loss = F.cross_entropy(model(x), ytr_d[idx])
+            with torch.autocast("cuda", dtype=torch.bfloat16, enabled=dev == "cuda"):
+                loss = F.cross_entropy(model(x).float(), ytr_d[idx])
             opt.zero_grad(set_to_none=True)
             loss.backward()
             opt.step()
